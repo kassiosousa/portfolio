@@ -36,7 +36,7 @@ const Projects: React.FC = () => {
       id="projects"
       ref={projectSectionRef}
     >
-      <h2 className="text-4xl font-bold text-white mb-8 text-left w-full">Projetos</h2>
+      <h2 className="text-4xl font-bold text-white mb-8 text-left w-full">Projects</h2>
 
       <div className="mb-8 flex flex-wrap gap-4">
         {allTags.map((tag) => (
