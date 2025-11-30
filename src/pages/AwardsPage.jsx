@@ -23,17 +23,33 @@ function AwardsPage() {
           <AwardsCard 
             // awardImg="/portfolio/jobs.png" 
             title="Best Game Design - Festival Guarnice de Cinema"
-            project="Desert Mirage - OPS Game Studio"
+            project="Desert Mirage - OPS Game Studio - 2025"
             description="
               Awarded for outstanding game design at the Festival Guarnice de Cinema.
             "
           />
           <AwardsCard 
             // awardImg="/portfolio/jobs.png" 
-            title="Best Arte - Festival Guarnice de Cinema"
-            project="Desert Mirage - OPS Game Studio"
+            title="Best Art - Festival Guarnice de Cinema"
+            project="Desert Mirage - OPS Game Studio - 2025"
             description="
               Awarded for outstanding game art at the Festival Guarnice de Cinema.
+            "
+          />
+          <AwardsCard 
+            // awardImg="/portfolio/jobs.png" 
+            title="Best Soundtrack - Festival Guarnice de Cinema"
+            project="Vem Guarnice - OPS Game Studio"
+            description="
+              Awarded for outstanding game sound at the Festival Guarnice de Cinema.
+            "
+          />
+          <AwardsCard 
+            // awardImg="/portfolio/jobs.png" 
+            title="Best Game - Festival Guarnice de Cinema"
+            project="Lunar Axe - OPS Game Studio - 2021"
+            description="
+              Awarded for outstanding game at the Festival Guarnice de Cinema.
             "
           />
         </section>
