@@ -32,9 +32,9 @@ const About = () => {
         {/* Trabalho */}
         <h3 className="text-2xl font-semibold text-white-700 pb-3 pt-3">Work</h3>
         <p className="text-lg text-gray-100">
-          <strong><a className="text-blue-400 hover:underline" href="#" target="_blank" rel="noopener noreferrer">Freelancer</a></strong> 
-          <span className="text-gray-400"> //// </span> 
-          <span>Freelancer Programmer [2025-]</span>
+          <strong><a className="text-blue-400 hover:underline" href="https://mosyle.com" target="_blank" rel="noopener noreferrer">Mosyle</a></strong>
+          <span className="text-gray-400"> //// </span>
+          <span>Senior Full Stack Software Engineer [2026-]</span>
         </p>
         <p className="text-lg text-gray-100">
           <strong><a className="text-blue-400 hover:underline" href="https://solides.com.br/" target="_blank" rel="noopener noreferrer">Sólides Tecnologia</a></strong> 
@@ -60,6 +60,11 @@ const About = () => {
 
         {/* Educação */}
         <h3 className="text-2xl font-semibold text-white-700 pb-3 pt-3">Education</h3>
+        <p className="text-lg text-gray-100">
+          <strong>IFMA</strong>
+          <span className="text-gray-400"> //// </span>
+          <span>Master's Degree - Computer Science [2026]</span>
+        </p>
         <p className="text-lg text-gray-100">
           <strong>BAYSWATER</strong> 
           <span className="text-gray-400"> //// </span> 
