@@ -46,7 +46,7 @@ function HomePage() {
           <p className="text-[#A0A0A0] mb-6">e
             Here you will find some of the personal and clients projects that I've worked or created
           </p>
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-4 gap-6">
             <ProjectCard 
               title="JOBS - Job Board Platform"
               picture="/portfolio/jobs.png"
@@ -77,7 +77,20 @@ function HomePage() {
               tools={["PHP", "CodeIgniter", "Mysql", "Git", "Docker"]}
               link="https://seletivos.dted.ufma.br/"
             />
-            <ProjectCard 
+            <ProjectCard
+              title="AccessMule - Access & Password Management"
+              picture="https://www.accessmule.com/images/illustrations/webp/top_01.webp"
+              company="Mosyle"
+              description="
+                An integrated access and password management platform built for small and medium-sized businesses.
+                Centralizes employee permissions, automates onboarding/offboarding workflows, and enforces role-based
+                access control with zero-knowledge password management, audit trails, and integrations with Google
+                Workspace and Microsoft Azure AD.
+              "
+              tools={["PHP", "ReactJS", "MySQL"]}
+              link="https://www.accessmule.com"
+            />
+            <ProjectCard
               title="OPS - Game Studio Site and Management Platform"
               picture="/portfolio/ops.png"
               company="OPS Game Studio"
